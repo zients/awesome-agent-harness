@@ -22,7 +22,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 ### Development Workflow
 
 - [Addy Osmani's Agent Skills](https://github.com/addyosmani/agent-skills) - Engineering skills for specifications, planning, implementation, testing, code review, web performance, and release.
-- [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - CLI and skills for native desktop automation on macOS, Windows, and Linux. Requires OS permissions; the optional JEV helper sends screen descriptions to a configured model.
+- [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - CLI and skills for native desktop automation on macOS, Windows, and Linux. Requires OS permissions. The optional JEV helper sends screen descriptions to a configured model and requires a source checkout and a Typesafe API key.
 - [caveman](https://github.com/JuliusBrussee/caveman) - Reply and writing style skill that reduces verbosity while preserving technical details, with an optional local proxy.
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Engineering skills for requirements interviews (`grill-me`, `grill-with-docs`), TDD, debugging, architecture, planning, and handoffs.
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Specification workflows for proposals, design, tasks, validation, and change archiving. Requires the OpenSpec CLI.
@@ -34,7 +34,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Codebase Understanding
 
-- [Graphify](https://github.com/Graphify-Labs/graphify) - CLI and skill for querying code and documents as a knowledge graph, with HTML and Obsidian views. Non-code extraction uses your agent's model or an API key.
+- [Graphify](https://github.com/Graphify-Labs/graphify) - CLI and skill for querying code and documents as a knowledge graph, with HTML and Obsidian views. Semantic extraction can use your agent's model, local Ollama, or a hosted model API.
 
 ### Frontend & Design
 
@@ -49,13 +49,13 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - HTML/CSS video rendering with agent skills for authoring, preview, validation, and MP4 export.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Agent skills, tools, and pipelines for video research, scripting, assets, editing, and rendering. AGPL-3.0; optional generation services require separate credentials.
-- [open-slide](https://github.com/open-slide/open-slide) - React slide framework and agent skills for fixed-canvas authoring, preview comments, presentation mode, and HTML/PDF export.
+- [open-slide](https://github.com/open-slide/open-slide) - React slide framework and agent skills for fixed-canvas authoring, preview comments, presentation mode, and export to HTML, PDF, and PPTX.
 
 ### Product & Marketing
 
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Claude Code SEO/GEO audits with local crawling, rendering, schema checks, drift tracking, and reports. Requires Python; browser checks need Chromium, and external SEO APIs are optional.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing workflows for copywriting, SEO, analytics, advertising, lifecycle messaging, pricing, launches, and conversion optimization.
-- [NotFair](https://github.com/nowork-studio/notfair-plugin) - SEO/GEO and marketing workflows. Local Google helpers use gcloud credentials; hosted integrations require a NotFair account. Includes a configurable update checker.
+- [NotFair](https://github.com/nowork-studio/notfair-plugin) - SEO/GEO and marketing workflows. Live account data uses the hosted NotFair MCP and requires NotFair sign-in via OAuth and connected platform accounts.
 - [PM Skills](https://github.com/phuryn/pm-skills) - Product workflows for discovery, strategy, PRDs, prioritization, research, analytics, launches, and growth.
 
 ### Research
@@ -65,8 +65,8 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Security
 
-- [clawsec](https://github.com/prompt-security/clawsec) - Security workflows for OpenClaw and Hermes, including drift checks, audits, and skill integrity verification. AGPL-3.0.
-- [Codex Security](https://github.com/openai/codex-security) - Official CLI and TypeScript SDK for finding, validating, and fixing code vulnerabilities. Requires Codex authentication; some access needs Trusted Access for Cyber.
+- [clawsec](https://github.com/prompt-security/clawsec) - Security workflows for OpenClaw, Hermes, NanoClaw, and PicoClaw, including drift checks, audits, and skill integrity verification. AGPL-3.0.
+- [Codex Security](https://github.com/openai/codex-security) - Official CLI and TypeScript SDK for finding, validating, and fixing code vulnerabilities. Scans require ChatGPT sign-in or an API key. Some requests and findings require Trusted Access for Cyber.
 - [Reverse Engineer Anything (REA)](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Skill and local CLI/MCP for binary and JavaScript/Electron investigation with source-linked evidence. Requires Node.js; deep native analysis needs an engine such as Ghidra or IDA.
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) - Router for reverse engineering, authorized testing, and security research. Requires Java, Node.js, Python, and local analysis tools.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA scanner for vulnerabilities and malicious patterns in agent skills, with static checks, optional model analysis, and SARIF output.
@@ -74,7 +74,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Official Platform Skills
 
-- [Cursor Team Skills](https://github.com/cursor/plugins) - Cursor team's skills and plugins for development workflows, including strict maintainability and code-quality reviews.
+- [Cursor Team Kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) - Official Cursor plugin for CI, code review, shipping, and test reliability, including strict maintainability checks.
 - [Gemini API Skills](https://github.com/google-gemini/gemini-skills) - Skills for Gemini APIs, SDKs, Live API, and model integration.
 - [Google Skills](https://github.com/google/skills) - Skills for Google products, including Google Cloud, Firebase, BigQuery, Cloud Run, and GKE.
 - [Microsoft Skills](https://github.com/microsoft/skills) - Skills, MCP servers, and custom agents for Microsoft products, SDKs, and cloud services.
@@ -85,7 +85,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ## Skill Collections
 
-- [AAS Core](https://github.com/sickn33/agentic-awesome-skills) - Skill catalog with a local CLI/MCP for search, agent-owned selection, validation, and plan previews. Apply and recovery remain experimental.
+- [AAS Core](https://github.com/sickn33/agentic-awesome-skills) - Skill catalog with a local CLI/MCP for search, agent-owned selection, validation, and plan previews. Apply and recovery remain experimental. npm publishing and npm-based setup for the current Core release are paused. Install individual skills from GitHub.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) - Cross-domain specialist role library with installation and conversion scripts for multiple coding agents.
 - [Claude Code Skills & Plugins](https://github.com/alirezarezvani/claude-skills) - Cross-domain skills, plugins, and agent templates for engineering, operations, marketing, security, leadership, and research.
 
