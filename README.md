@@ -24,6 +24,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [Addy Osmani's Agent Skills](https://github.com/addyosmani/agent-skills) - Engineering skills for specifications, planning, implementation, testing, code review, web performance, and release.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - CLI and skills for native desktop automation on macOS, Windows, and Linux. Requires OS permissions. The optional JEV helper sends screen descriptions to a configured model and requires a source checkout and a Typesafe API key.
 - [caveman](https://github.com/JuliusBrussee/caveman) - Reply and writing style skill that reduces verbosity while preserving technical details, with an optional local proxy.
+- [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) - Coding-agent skill pack for non-engineers: a Define/Plan/Build/Verify loop, stakes tiers, and behavioural tests that refuse to ship past a failed check.
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Engineering skills for requirements interviews (`grill-me`, `grill-with-docs`), TDD, debugging, architecture, planning, and handoffs.
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Specification workflows for proposals, design, tasks, validation, and change archiving. Requires the OpenSpec CLI.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) - Persistent file-based planning for long-running agent tasks, with plans, findings, and progress kept in the project.
