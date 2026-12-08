@@ -62,6 +62,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 - [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) - Claude Code pipeline for literature review, writing, peer review, revision, and citation checks; a [Codex adapter](https://github.com/Imbad0202/academic-research-skills-codex) is also available. CC BY-NC 4.0.
 - [last30days](https://github.com/mvanhorn/last30days-skill) - Research recent discussion, sentiment, and trends across social platforms, developer communities, GitHub, and the web.
+- [storm-fusion-research](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) - Human-gated multi-model research panel: source-grounded seats, a judge, and quote-level citation verification that stops a failing report before you see it.
 
 ### Security
 
