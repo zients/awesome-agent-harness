@@ -54,6 +54,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Product & Marketing
 
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code toolkit for SEO, answer-engine, and AI search visibility audits. Requires Claude Code 2.0 or later.
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Claude Code SEO/GEO audits with local crawling, rendering, schema checks, drift tracking, and reports. Requires Python; browser checks need Chromium, and external SEO APIs are optional.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing workflows for copywriting, SEO, analytics, advertising, lifecycle messaging, pricing, launches, and conversion optimization.
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) - SEO/GEO and marketing workflows. Live account data uses the hosted NotFair MCP and requires NotFair sign-in via OAuth and connected platform accounts.
