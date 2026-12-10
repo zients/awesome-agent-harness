@@ -34,6 +34,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Codebase Understanding
 
+- [Archify](https://github.com/tt-a1i/archify) - Skill and CLI for interactive HTML architecture diagrams, explainers, codebase diagnosis, PR walkthroughs, and story videos. Requires Node.js 18+; includes opt-out update checks.
 - [Graphify](https://github.com/Graphify-Labs/graphify) - CLI and skill for querying code and documents as a knowledge graph, with HTML and Obsidian views. Semantic extraction can use your agent's model, local Ollama, or a hosted model API.
 
 ### Frontend & Design
@@ -66,6 +67,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 ### Security
 
 - [clawsec](https://github.com/prompt-security/clawsec) - Security workflows for OpenClaw, Hermes, NanoClaw, and PicoClaw, including drift checks, audits, and skill integrity verification. AGPL-3.0.
+- [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Multi-phase codebase security audits, CI diff reviews, and threat modeling with independent verification and structured findings. Requires a coding agent with subagent support, Node.js 18+, and Git; optional dependency checks query OSV and package registries after approval.
 - [Codex Security](https://github.com/openai/codex-security) - Official CLI and TypeScript SDK for finding, validating, and fixing code vulnerabilities. Scans require ChatGPT sign-in or an API key. Some requests and findings require Trusted Access for Cyber.
 - [Reverse Engineer Anything (REA)](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Skill and local CLI/MCP for binary and JavaScript/Electron investigation with source-linked evidence. Requires Node.js; deep native analysis needs an engine such as Ghidra or IDA.
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) - Router for reverse engineering, authorized testing, and security research. Requires Java, Node.js, Python, and local analysis tools.
@@ -78,6 +80,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [Gemini API Skills](https://github.com/google-gemini/gemini-skills) - Skills for Gemini APIs, SDKs, Live API, and model integration.
 - [Google Skills](https://github.com/google/skills) - Skills for Google products, including Google Cloud, Firebase, BigQuery, Cloud Run, and GKE.
 - [Microsoft Skills](https://github.com/microsoft/skills) - Skills, MCP servers, and custom agents for Microsoft products, SDKs, and cloud services.
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) - Web platform skills and CLI stewarded by Chrome, Edge, Firefox, and MDN for modern browser APIs, layouts, performance, and legacy-pattern scans. Requires Node.js 22+; includes opt-out anonymous telemetry. Guide content is CC BY 4.0.
 - [.NET Agent Skills](https://github.com/dotnet/skills) - Official .NET/C# skills and host-specific custom agents maintained by the .NET team.
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - Skills for Obsidian Markdown, properties, Bases, Canvas, CLI workflows, and web-to-Markdown extraction.
 - [Supabase Agent Skills](https://github.com/supabase/agent-skills) - Postgres and backend development guidance for agents working with Supabase.
