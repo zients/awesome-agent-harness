@@ -22,7 +22,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 ### Development Workflow
 
 - [Addy Osmani's Agent Skills](https://github.com/addyosmani/agent-skills) - Engineering skills for specifications, planning, implementation, testing, code review, web performance, and release.
-- [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - CLI and skills for native desktop automation on macOS, Windows, and Linux. Requires OS permissions. The optional JEV helper sends screen descriptions to a configured model and requires a source checkout and a Typesafe API key.
+- [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - CLI, MCP server, C library, and skills for native desktop automation on macOS, Windows, and Linux. Requires OS permissions.
 - [caveman](https://github.com/JuliusBrussee/caveman) - Reply and writing style skill that reduces verbosity while preserving technical details, with an optional local proxy.
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Engineering skills for requirements interviews (`grill-me`, `grill-with-docs`), TDD, debugging, architecture, planning, and handoffs.
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Specification workflows for proposals, design, tasks, validation, and change archiving. Requires the OpenSpec CLI.
@@ -88,7 +88,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ## Skill Collections
 
-- [AAS Core](https://github.com/sickn33/agentic-awesome-skills) - Skill catalog with a local CLI/MCP for search, agent-owned selection, validation, and plan previews. Apply and recovery remain experimental. npm publishing and npm-based setup for the current Core release are paused. Install individual skills from GitHub.
+- [AAS Core](https://github.com/sickn33/agentic-awesome-skills) - Skill catalog with a local CLI/MCP for search, agent-owned selection, validation, and plan previews. Apply and recovery remain experimental; original content is CC BY 4.0 and imported skills keep their upstream licenses.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) - Cross-domain specialist role library with installation and conversion scripts for multiple coding agents.
 - [Claude Code Skills & Plugins](https://github.com/alirezarezvani/claude-skills) - Cross-domain skills, plugins, and agent templates for engineering, operations, marketing, security, leadership, and research.
 
