@@ -48,6 +48,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Presentations & Video
 
+- [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editing and automated output verification for coding agents. Requires Python 3.10+ and FFmpeg 6.1+ with `ffprobe`. No API key required.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - HTML/CSS video rendering with agent skills for authoring, preview, validation, and MP4 export.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Agent skills, tools, and pipelines for video research, scripting, assets, editing, and rendering. AGPL-3.0; optional generation services require separate credentials.
 - [open-slide](https://github.com/open-slide/open-slide) - React slide framework and agent skills for fixed-canvas authoring, preview comments, presentation mode, and export to HTML, PDF, and PPTX.
