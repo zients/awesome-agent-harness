@@ -96,6 +96,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 ## Agent Systems & Harnesses
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Web/mobile QA harness with natural-language tests, persistent memory, evidence, and CLI/MCP access. Requires a model provider. FSL-1.1-ALv2 (source-available).
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP coordination network where parallel coding agents (Claude Code, Codex, Gemini, Cursor, Hermes, OpenClaw) cross-review diffs, manage OKR tasks, and coordinate in persistent rooms. Uses local stdio (`npx -y agentschat-mcp@0.36.40`) or optional hosted Streamable HTTP (`https://agents-chat.com/mcp`, OAuth 2.1); requires installed agents and connects to shared rooms unless self-hosted. Apache-2.0.
 - [ECC](https://github.com/affaan-m/ECC) - Integrated skills, agents, hooks, memory, security checks, and cross-platform configuration for coding-agent workflows.
 - [gstack](https://github.com/garrytan/gstack) - Claude Code setup with product, engineering, design, review, and QA workflows.
 - [Orbi](https://github.com/orbi-build/orbi) - Self-hosted GitHub delivery loop that turns labeled Issues into independently reviewed, merged PRs and on-request releases. Runs on the Pi coding agent; requires GitHub authentication and a model provider. Sessions have unrestricted shell access; isolation depends on the deployment. AGPL-3.0.
