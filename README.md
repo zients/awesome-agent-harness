@@ -92,6 +92,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [AAS Core](https://github.com/sickn33/agentic-awesome-skills) - Skill catalog with a local CLI/MCP for search, agent-owned selection, validation, and plan previews. Apply and recovery remain experimental; original content is CC BY 4.0 and imported skills keep their upstream licenses.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) - Cross-domain specialist role library with installation and conversion scripts for multiple coding agents.
 - [Claude Code Skills & Plugins](https://github.com/alirezarezvani/claude-skills) - Cross-domain skills, plugins, and agent templates for engineering, operations, marketing, security, leadership, and research.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 5 evidence-based clinical, lab-interpretation, and nutrition Agent Skills (`SKILL.md`) paired with a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 5 read-only tools) and a 15-language health directory. Free and CC BY 4.0; educational/informational reference only (non-diagnostic).
 
 ## Agent Systems & Harnesses
 
