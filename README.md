@@ -95,6 +95,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ## Agent Systems & Harnesses
 
+- [Agent Harness](https://github.com/fainir/agent-harness) - Skills, repository rules, and Stop hooks for Claude Code and Codex that track unfinished work in a task ledger and check for evidence before the agent stops. Live use requires an authenticated agent client with model access.
 - [Agent QA](https://github.com/vostride/agent-qa) - Web/mobile QA harness with natural-language tests, persistent memory, evidence, and CLI/MCP access. Requires a model provider. FSL-1.1-ALv2 (source-available).
 - [ECC](https://github.com/affaan-m/ECC) - Integrated skills, agents, hooks, memory, security checks, and cross-platform configuration for coding-agent workflows.
 - [gstack](https://github.com/garrytan/gstack) - Claude Code setup with product, engineering, design, review, and QA workflows.
