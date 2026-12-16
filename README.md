@@ -24,6 +24,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [Addy Osmani's Agent Skills](https://github.com/addyosmani/agent-skills) - Engineering skills for specifications, planning, implementation, testing, code review, web performance, and release.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - CLI, MCP server, C library, and skills for native desktop automation on macOS, Windows, and Linux. Requires OS permissions.
 - [caveman](https://github.com/JuliusBrussee/caveman) - Reply and writing style skill that reduces verbosity while preserving technical details, with an optional local proxy.
+- [Context Mode](https://github.com/mksglu/context-mode) - Local plugin that indexes tool output in SQLite so coding agents can retrieve relevant excerpts. Requires Node.js 24.15+ and runs commands with the host user's permissions. Elastic License 2.0 (source-available).
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Engineering skills for requirements interviews (`grill-me`, `grill-with-docs`), TDD, debugging, architecture, planning, and handoffs.
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Specification workflows for proposals, design, tasks, validation, and change archiving. Requires the OpenSpec CLI.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) - Persistent file-based planning for long-running agent tasks, with plans, findings, and progress kept in the project.
@@ -84,6 +85,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) - Web platform skills and CLI stewarded by Chrome, Edge, Firefox, and MDN for modern browser APIs, layouts, performance, and legacy-pattern scans. Requires Node.js 22+; includes opt-out anonymous telemetry. Guide content is CC BY 4.0.
 - [.NET Agent Skills](https://github.com/dotnet/skills) - Official .NET/C# skills and host-specific custom agents maintained by the .NET team.
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - Skills for Obsidian Markdown, properties, Bases, Canvas, CLI workflows, and web-to-Markdown extraction.
+- [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) - Google Stitch skills for turning web apps into editable designs and generating React or React Native components from those designs. Requires the hosted Stitch MCP server and a Stitch API key.
 - [Supabase Agent Skills](https://github.com/supabase/agent-skills) - Postgres and backend development guidance for agents working with Supabase.
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - React, Next.js, composition, performance, and web design guidance from Vercel.
 
@@ -92,6 +94,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [AAS Core](https://github.com/sickn33/agentic-awesome-skills) - Skill catalog with a local CLI/MCP for search, agent-owned selection, validation, and plan previews. Apply and recovery remain experimental; original content is CC BY 4.0 and imported skills keep their upstream licenses.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) - Cross-domain specialist role library with installation and conversion scripts for multiple coding agents.
 - [Claude Code Skills & Plugins](https://github.com/alirezarezvani/claude-skills) - Cross-domain skills, plugins, and agent templates for engineering, operations, marketing, security, leadership, and research.
+- [OpenAI Plugins](https://github.com/openai/plugins) - Official Codex plugins for app development, design, project planning, and deployment. Some integrations require third-party accounts.
 
 ## Agent Systems & Harnesses
 
