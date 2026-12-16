@@ -98,7 +98,6 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ## Agent Systems & Harnesses
 
-- [Agent QA](https://github.com/vostride/agent-qa) - QA harness for testing web and mobile apps in natural language, with persistent memory, a CLI, and MCP support. Requires Node.js 24+ and a model provider. FSL-1.1-ALv2 (source-available).
 - [ECC](https://github.com/affaan-m/ECC) - Integrated skills, agents, hooks, memory, and security checks for coding agents. The universal installer requires Node.js 18+.
 - [gstack](https://github.com/garrytan/gstack) - Skills for planning, engineering, design review, and QA in Claude Code and Codex. Setup uses Git and Bun. The default Claude Code setup registers user-level hooks.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Agent runtime that turns past tasks into reusable skills, maintains persistent memory, and delegates work to parallel subagents. Requires a model provider. Terminal commands run on the host by default.
