@@ -67,6 +67,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 ### Security
 
+- [agent-skill-audit-lite](https://github.com/pipi-radar-tw/agent-skill-audit-lite) - Read-only static pre-check skill for agent skills before installing; flags curl|sh, eval/exec, unpinned npx, credential paths, shipped bytecode, and missing SKILL.md frontmatter. Stdlib Python only, no network, never executes scanned code. MIT.
 - [clawsec](https://github.com/prompt-security/clawsec) - Security workflows for OpenClaw, Hermes, NanoClaw, and PicoClaw, including drift checks, audits, and skill integrity verification. AGPL-3.0.
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Multi-phase codebase security audits, CI diff reviews, and threat modeling with independent verification and structured findings. Requires a coding agent with subagent support, Node.js 18+, and Git; optional dependency checks query OSV and package registries after approval.
 - [Codex Security](https://github.com/openai/codex-security) - Official CLI and TypeScript SDK for finding, validating, and fixing code vulnerabilities. Scans require ChatGPT sign-in or an API key. Some requests and findings require Trusted Access for Cyber.
