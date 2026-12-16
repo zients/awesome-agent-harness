@@ -58,7 +58,6 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Claude Code plugin for SEO audits, AI search visibility, technical checks, schema, and content analysis. Requires Python 3.11–3.14 and Node.js. Optional integrations may require paid API access.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing workflows for copywriting, SEO, analytics, advertising, lifecycle messaging, pricing, launches, and conversion optimization.
-- [NotFair](https://github.com/nowork-studio/notfair-plugin) - SEO/GEO and marketing workflows. Live account data uses the hosted NotFair MCP and requires NotFair sign-in via OAuth and connected platform accounts.
 - [PM Skills](https://github.com/phuryn/pm-skills) - Product workflows for discovery, strategy, PRDs, prioritization, research, analytics, launches, and growth.
 
 ### Research
