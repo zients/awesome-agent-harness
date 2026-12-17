@@ -57,6 +57,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 ### Product & Marketing
 
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Claude Code plugin for SEO audits, AI search visibility, technical checks, schema, and content analysis. Requires Python 3.11–3.14 and Node.js. Optional integrations may require paid API access.
+- [Local Business Demo Toolkit](https://github.com/yahyaghourab/local-business-demo-toolkit) - Agent skills for demo-first local-business website outreach, with verified-facts and approval rules.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing workflows for copywriting, SEO, analytics, advertising, lifecycle messaging, pricing, launches, and conversion optimization.
 - [PM Skills](https://github.com/phuryn/pm-skills) - Product workflows for discovery, strategy, PRDs, prioritization, research, analytics, launches, and growth.
 
