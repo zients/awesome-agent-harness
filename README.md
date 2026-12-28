@@ -30,6 +30,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) - CLI for proposing, planning, and archiving changes against project specifications. The npm package requires Node.js 22.20+. Anonymous usage statistics are on by default outside CI and can be disabled.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) - Persistent file-based planning for long-running agent tasks, with plans, findings, and progress kept in the project.
 - [ponytail](https://github.com/DietrichGebert/ponytail) - Coding guidelines focused on YAGNI, reuse, standard libraries, and simpler implementations.
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) - Retrieves earlier coding decisions with their source quotes across agent sessions. Requires a chat model API key and may incur provider charges.
 - [Superpowers](https://github.com/obra/superpowers) - Skills for brainstorming, planning, TDD, code review, and verification. The optional visual companion sends the plugin version when loading its logo unless telemetry is disabled.
 - [Waza](https://github.com/tw93/Waza) - Engineering playbooks for planning, UI work, debugging, review, writing, research, and agent setup audits.
 - [Worktrunk](https://github.com/max-sixty/worktrunk) - Git worktree CLI and skills for parallel coding workflows, with lifecycle hooks and merge support. Optional commit generation uses a model.
