@@ -96,6 +96,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 ## Agent Systems & Harnesses
 
 - [ECC](https://github.com/affaan-m/ECC) - Integrated skills, agents, hooks, memory, and security checks for coding agents. The universal installer requires Node.js 18+.
+- [goolux](https://github.com/Xnett-Dev/goolux) - Local-first AI coding harness with terminal, desktop and paired-browser clients, local or optional cloud models, and reviewable edits.
 - [gstack](https://github.com/garrytan/gstack) - Skills for planning, code review, and shipping in Claude Code and Codex. Setup uses Git and Bun. The default Claude Code setup registers user-level hooks. New installs include opt-out usage telemetry, with consent requested first in Europe.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Agent runtime that turns past tasks into reusable skills, maintains persistent memory, and delegates work to parallel subagents. Requires a model provider. Terminal commands run on the host by default.
 - [oh-my-pi](https://github.com/can1357/oh-my-pi) - Coding agent harness (Pi fork) with TUI, SDK, RPC, and ACP interfaces, LSP and DAP support, parallel subagents, and cross-tool repo config discovery. Requires a model provider. Tool calls auto-approve on the host without OS sandboxing, repo hooks and MCP config load by default, and update checks are opt-out.
