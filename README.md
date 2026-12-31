@@ -47,6 +47,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [Jakub Krehel Skills](https://github.com/jakubkrehel/skills) - Interface skills for reviewing accessibility, layout, typography, color, UI polish, and product copy, plus component-state and design-to-code tools. Figma builds require a Figma MCP server.
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Frontend skill for company websites with layout, typography, imagery, and visual checks. Its scripts require Node.js 22+ and Chrome, Edge, or Chromium.
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - UI/UX design guidance for styles, color palettes, typography, layouts, accessibility, and implementation patterns. The search script requires Python 3.
+- [Web Performance Optimization](https://github.com/leongaooo/web-performance-optimization-skill) - Skill that turns "the page is slow" into a measurable business usable moment, runs one falsifiable experiment, and re-measures under the same conditions; ships an offline HAR summarizer that never echoes URLs. Skill text is Chinese. The HAR tool needs Python 3.9+ and no network.
 
 ### Presentations & Video
 
