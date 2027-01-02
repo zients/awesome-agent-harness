@@ -106,6 +106,7 @@ A curated list of skills, workflows, tools, and harnesses for coding agents. Che
 - [Pi](https://github.com/earendil-works/pi) - Minimal, extensible coding agent harness with TUI, SDK, and RPC interfaces, plus skills, extensions, and shareable packages. Requires Node.js 22.19+ and a model provider. Commands run with the user's permissions by default, and update checks are opt-out.
 - [Sage](https://github.com/ZHangZHengEric/Sage) - Agent runtime with Desktop, Server, and Python hosts, MCP tools, skills, and task-feedback evaluation of candidate versions. Requires Python 3.12+ and a model provider; local execution is not container-isolated.
 - [Sandcastle](https://github.com/mattpocock/sandcastle) - TypeScript SDK and CLI for orchestrating sandboxed coding agents across Git branches. Isolation depends on the configured backend.
+- [superblood](https://github.com/yanstd888/superblood) - Pre-alpha coding agent harness in Blood with quota-aware routing, explained 429 fallback, per-task scope-lock, and secret redaction, supervised from Telegram or a local Web UI. Requires a model provider; not yet safe for real API keys. MIT.
 - [T3 Code](https://github.com/pingdotgg/t3code) - Web, desktop, and mobile control surface for existing coding agents. Requires installed, authenticated agents; remote access exposes their file and command permissions.
 
 ## Standards & References
